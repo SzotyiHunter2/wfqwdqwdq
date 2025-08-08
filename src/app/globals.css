@@ -1,0 +1,246 @@
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --background: 0 0% 0%; /* AMOLED Fekete */
+    --foreground: 0 0% 98%;
+
+    --card: 0 0% 5%;
+    --card-foreground: 0 0% 98%;
+
+    --popover: 0 0% 3%;
+    --popover-foreground: 0 0% 98%;
+
+    --primary: 0 0% 90%; 
+    --primary-foreground: 0 0% 9%;
+
+    --secondary: 0 0% 13%;
+    --secondary-foreground: 0 0% 98%;
+
+    --muted: 0 0% 10%;
+    --muted-foreground: 0 0% 65%;
+
+    --accent: 0 0% 25%;
+    --accent-foreground: 0 0% 98%;
+
+    --destructive: 0 62.8% 50.6%;
+    --destructive-foreground: 0 0% 98%;
+
+    --border: 0 0% 12%;
+    --input: 0 0% 8%;
+    --ring: 0 0% 90%;
+
+    --radius: 0.5rem;
+  }
+
+  .dark {
+    --background: 0 0% 0%;
+    --foreground: 0 0% 98%;
+    --card: 0 0% 5%;
+    --card-foreground: 0 0% 98%;
+    --popover: 0 0% 3%;
+    --popover-foreground: 0 0% 98%;
+    --primary: 0 0% 90%;
+    --primary-foreground: 0 0% 9%;
+    --secondary: 0 0% 13%;
+    --secondary-foreground: 0 0% 98%;
+    --muted: 0 0% 10%;
+    --muted-foreground: 0 0% 65%;
+    --accent: 0 0% 25%;
+    --accent-foreground: 0 0% 98%;
+    --destructive: 0 62.8% 50.6%;
+    --destructive-foreground: 0 0% 98%;
+    --border: 0 0% 12%;
+    --input: 0 0% 8%;
+    --ring: 0 0% 90%;
+  }
+
+  [data-theme="christmas"] {
+    --background: 220 40% 10%; /* Sötét éjkék */
+    --foreground: 210 40% 98%;
+    --card: 220 40% 14%; 
+    --card-foreground: 210 40% 98%;
+    --popover: 220 40% 8%;
+    --popover-foreground: 210 40% 98%;
+    --primary: 350 78% 55%; /* Ünnepi piros */
+    --primary-foreground: 350 100% 98%;
+    --secondary: 150 54% 38%; /* Fenyőzöld */
+    --secondary-foreground: 150 100% 98%;
+    --muted: 220 40% 20%;
+    --muted-foreground: 220 15% 65%;
+    --accent: 45 100% 51%; /* Arany */
+    --accent-foreground: 220 40% 10%;
+    --destructive: 0 63% 31%;
+    --destructive-foreground: 210 40% 98%;
+    --border: 220 40% 22%;
+    --input: 220 40% 18%;
+    --ring: 350 78% 55%;
+  }
+  
+  [data-theme="halloween"] {
+    --background: 20 10% 8%; /* Sötét, meleg fekete */
+    --foreground: 30 90% 95%;
+    --card: 20 10% 12%;
+    --card-foreground: 30 90% 95%;
+    --popover: 20 10% 6%;
+    --popover-foreground: 30 90% 95%;
+    --primary: 25 95% 55%; /* Töklámpás narancs */
+    --primary-foreground: 25 100% 98%;
+    --secondary: 270 50% 45%; /* Mély lila */
+    --secondary-foreground: 270 100% 98%;
+    --muted: 20 10% 18%;
+    --muted-foreground: 30 10% 65%;
+    --accent: 80 80% 50%; /* Nyálkás zöld */
+    --accent-foreground: 80 100% 10%;
+    --destructive: 0 70% 45%;
+    --destructive-foreground: 0 100% 98%;
+    --border: 20 10% 20%;
+    --input: 20 10% 16%;
+    --ring: 25 95% 55%;
+  }
+
+  [data-theme="easter"] {
+    --background: 240 10% 9%; /* Sötét, hideg fekete */
+    --foreground: 240 20% 98%;
+    --card: 240 10% 13%;
+    --card-foreground: 240 20% 98%;
+    --popover: 240 10% 7%;
+    --popover-foreground: 240 20% 98%;
+    --primary: 330 100% 85%; /* Pasztell rózsaszín */
+    --primary-foreground: 330 60% 15%;
+    --secondary: 210 100% 80%; /* Pasztell kék */
+    --secondary-foreground: 210 60% 15%;
+    --muted: 240 10% 19%;
+    --muted-foreground: 240 10% 65%;
+    --accent: 60 100% 80%; /* Pasztell sárga */
+    --accent-foreground: 60 60% 15%;
+    --destructive: 0 70% 45%;
+    --destructive-foreground: 0 100% 98%;
+    --border: 240 10% 21%;
+    --input: 240 10% 17%;
+    --ring: 330 100% 85%;
+  }
+
+  [data-theme="newyear"] {
+    --background: 220 5% 5%; /* Mély fekete */
+    --foreground: 220 20% 98%;
+    --card: 220 5% 9%;
+    --card-foreground: 220 20% 98%;
+    --popover: 220 5% 3%;
+    --popover-foreground: 220 20% 98%;
+    --primary: 50 100% 70%; /* Fényes arany */
+    --primary-foreground: 50 100% 10%;
+    --secondary: 220 15% 75%; /* Csillogó ezüst */
+    --secondary-foreground: 220 20% 10%;
+    --muted: 220 5% 15%;
+    --muted-foreground: 220 10% 65%;
+    --accent: 220 100% 65%; /* Élénk kék */
+    --accent-foreground: 220 100% 98%;
+    --destructive: 0 70% 45%;
+    --destructive-foreground: 0 100% 98%;
+    --border: 220 5% 18%;
+    --input: 220 5% 13%;
+    --ring: 50 100% 70%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+  body {
+    @apply bg-background text-foreground;
+  }
+
+  .loader {
+    width: 48px;
+    height: 48px;
+    border: 3px solid hsl(var(--foreground));
+    border-bottom-color: hsl(var(--primary));
+    border-radius: 50%;
+    display: inline-block;
+    box-sizing: border-box;
+    animation: rotation 1s linear infinite;
+  }
+
+  @keyframes rotation {
+    0% {
+        transform: rotate(0deg);
+    }
+    100% {
+        transform: rotate(360deg);
+    }
+  }
+
+
+  ::-webkit-scrollbar {
+    width: 8px;
+    height: 8px;
+  }
+  ::-webkit-scrollbar-track {
+    background: transparent;
+  }
+  ::-webkit-scrollbar-thumb {
+    background: #333;
+    border-radius: 4px;
+  }
+  ::-webkit-scrollbar-thumb:hover {
+    background: #444;
+  }
+  
+  .video-slider {
+    -webkit-appearance: none;
+    appearance: none;
+    background: transparent;
+    cursor: pointer;
+    width: 100%;
+  }
+
+  .video-slider::-webkit-slider-runnable-track {
+    background: linear-gradient(to right, hsl(var(--primary)) var(--progress-percent, 0%), hsl(var(--secondary)) var(--progress-percent, 0%));
+    height: 0.3rem;
+    border-radius: 0.25rem;
+  }
+
+  .video-slider::-moz-range-track {
+     background: linear-gradient(to right, hsl(var(--primary)) var(--progress-percent, 0%), hsl(var(--secondary)) var(--progress-percent, 0%));
+    height: 0.3rem;
+    border-radius: 0.25rem;
+  }
+
+  .video-slider::-webkit-slider-thumb {
+    -webkit-appearance: none;
+    appearance: none;
+    margin-top: -5px;
+    height: 14px;
+    width: 14px;
+    background-color: hsl(var(--primary));
+    border-radius: 9999px;
+    border: 2px solid hsl(var(--background));
+    transition: transform 0.2s ease;
+  }
+  
+  .video-slider:hover::-webkit-slider-thumb {
+    transform: scale(1.1);
+  }
+
+  .video-slider::-moz-range-thumb {
+    height: 14px;
+    width: 14px;
+    background-color: hsl(var(--primary));
+    border-radius: 9999px;
+    border: 2px solid hsl(var(--background));
+    transition: transform 0.2s ease;
+  }
+
+  .video-slider:hover::-moz-range-thumb {
+    transform: scale(1.1);
+  }
+
+  [aria-current="page"] {
+    @apply bg-card text-card-foreground;
+  }
+}
